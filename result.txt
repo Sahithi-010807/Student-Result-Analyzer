@@ -1,0 +1,34 @@
+STUDENT RESULTS
+
+Name: RAM
+Marks: [85, 90, 78]
+Total: 253
+Average: 84.33
+Grade: B
+-----------------------------
+Name: SITA
+Marks: [88, 92, 95]
+Total: 275
+Average: 91.67
+Grade: A
+-----------------------------
+Name: JOHN
+Marks: [70, 65, 80]
+Total: 215
+Average: 71.67
+Grade: C
+-----------------------------
+Name: SAI
+Marks: [95, 98, 97]
+Total: 290
+Average: 96.67
+Grade: A
+-----------------------------
+Name: VIVAAN
+Marks: [99, 100, 98]
+Total: 297
+Average: 99.00
+Grade: A
+-----------------------------
+
+Topper: VIVAAN with 297 marks
